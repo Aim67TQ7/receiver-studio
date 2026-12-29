@@ -1,5 +1,7 @@
 # Receiver Studio
 
+[![checks](https://github.com/Aim67TQ7/receiver-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Aim67TQ7/receiver-studio/actions/workflows/ci.yml)
+
 A Rust desktop app for macOS that detects Logitech receivers, reads stored
 pairings and pairs compatible devices using native HID++ commands. It uses
 eframe/egui for the desktop interface and hidapi for shared macOS HID access.
